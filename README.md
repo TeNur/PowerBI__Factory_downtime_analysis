@@ -6,7 +6,9 @@ Business case:
 Analysis of operational data with these key questions in mind: 
 
   Efficiency: how efficiently does the factory operate?
+ 
   Products: what actually is being produced? How much production capacity do drinks take?
+ 
   Downtime: what causes downtime and how much downtime there is? What could be done to reduce downtime?
 
 Findings:
